@@ -1,0 +1,79 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.25rem;
+
+    /* FemmeWear palette — OKLCH L C H */
+    /* #F7F2EE warm cream */
+    --background: 0.963 0.008 71;
+    --foreground: 0.145 0 0;
+
+    /* #FFFFFF white card */
+    --card: 1 0 0;
+    --card-foreground: 0.145 0 0;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.145 0 0;
+
+    /* #6B2F3A deep burgundy */
+    --primary: 0.385 0.115 15;
+    --primary-foreground: 0.985 0 0;
+
+    /* #F1E3DF blush beige */
+    --secondary: 0.92 0.022 30;
+    --secondary-foreground: 0.145 0 0;
+
+    /* muted */
+    --muted: 0.93 0.012 50;
+    --muted-foreground: 0.48 0.012 38;
+
+    /* accent = soft blush */
+    --accent: 0.92 0.022 30;
+    --accent-foreground: 0.385 0.115 15;
+
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    /* #D8CFCB border */
+    --border: 0.84 0.012 50;
+    --input: 0.84 0.012 50;
+    --ring: 0.385 0.115 15;
+
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+
+    --sidebar: 0.92 0.022 30;
+    --sidebar-foreground: 0.145 0 0;
+    --sidebar-primary: 0.385 0.115 15;
+    --sidebar-primary-foreground: 0.985 0 0;
+    --sidebar-accent: 0.963 0.008 71;
+    --sidebar-accent-foreground: 0.145 0 0;
+    --sidebar-border: 0.84 0.012 50;
+    --sidebar-ring: 0.385 0.115 15;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    @apply font-display;
+  }
+}
